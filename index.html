@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopEasy — Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site">
+    <header class="site-header container">
+      <div class="brand"><span class="logo-badge">SE</span><span>ShopEasy</span></div>
+      <nav class="main-nav">
+        <a href="index.html" class="active">Shop</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart <span id="cart-count" class="pill">0</span></a>
+      </nav>
+      <div class="header-actions">
+        <input id="searchBox" class="search" placeholder="Search products, e.g. earbuds" />
+        <select id="sort" aria-label="Sort products">
+          <option value="pop">Recommended</option>
+          <option value="low">Price: Low → High</option>
+          <option value="high">Price: High → Low</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero card">
+        <div>
+          <h1>Shop the essentials</h1>
+          <p class="muted">An E-commerce store — accessible, responsive, and ready for backend integration.</p>
+          <div style="margin-top:1rem">
+            <a class="btn btn-primary" href="products.html">Browse all products</a>
+          </div>
+        </div>
+        <img src="assets/hero.png" alt="Shopping illustration" class="hero-img" />
+      </section>
+
+      <section>
+        <h2 class="section-title">Featured products</h2>
+        <div id="products" class="products-grid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2025 ShopEasy — Demo • Built for learning</small>
+    </footer>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+  <script>initShop();</script>
+</body>
+</html>

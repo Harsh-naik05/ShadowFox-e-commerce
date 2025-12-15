@@ -1,0 +1,12 @@
+{
+  "name": "shopeasy-demo",
+  "version": "1.0.0",
+  "description": "Demo e-commerce project (expanded) - frontend + express template",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

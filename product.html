@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Product — ShopEasy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site">
+    <header class="site-header container">
+      <div class="brand"><span class="logo-badge">SE</span><span>ShopEasy</span></div>
+      <nav class="main-nav">
+        <a href="index.html">Shop</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart <span id="cart-count" class="pill">0</span></a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <div id="product-detail" class="card product-detail"></div>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2025 ShopEasy</small>
+    </footer>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+  <script>initProductDetail();</script>
+</body>
+</html>

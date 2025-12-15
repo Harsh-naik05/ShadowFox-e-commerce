@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart — ShopEasy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site">
+    <header class="site-header container">
+      <div class="brand"><span class="logo-badge">SE</span><span>ShopEasy</span></div>
+      <nav class="main-nav">
+        <a href="index.html">Shop</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html" class="active">Cart</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1 class="section-title">Your Cart</h1>
+      <div id="cart-items" class="cart-items"></div>
+      <div class="cart-summary card" id="cart-summary"></div>
+      <div style="margin-top:1rem">
+        <a id="checkout-btn" class="btn btn-primary" href="checkout.html">Proceed to Checkout</a>
+      </div>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2025 ShopEasy</small>
+    </footer>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+  <script>initCartPage();</script>
+</body>
+</html>

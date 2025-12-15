@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>All Products — ShopEasy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site">
+    <header class="site-header container">
+      <div class="brand"><span class="logo-badge">SE</span><span>ShopEasy</span></div>
+      <nav class="main-nav">
+        <a href="index.html">Shop</a>
+        <a href="products.html" class="active">Products</a>
+        <a href="cart.html">Cart <span id="cart-count" class="pill">0</span></a>
+      </nav>
+      <div class="header-actions">
+        <input id="searchBox" class="search" placeholder="Search products, e.g. mug" />
+        <select id="sort" aria-label="Sort products">
+          <option value="pop">Recommended</option>
+          <option value="low">Price: Low → High</option>
+          <option value="high">Price: High → Low</option>
+        </select>
+      </div>
+    </header>
+
+    <main class="container">
+      <section>
+        <h1 class="section-title">Products</h1>
+        <div id="products" class="products-grid" aria-live="polite"></div>
+        <div class="pagination" id="pagination"></div>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2025 ShopEasy — Demo</small>
+    </footer>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+  <script>initProductsPage();</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout — ShopEasy</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site">
+    <header class="site-header container">
+      <div class="brand"><span class="logo-badge">SE</span><span>ShopEasy</span></div>
+      <nav class="main-nav">
+        <a href="index.html">Shop</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+      </nav>
+    </header>
+
+    <main class="container">
+      <h1 class="section-title">Checkout</h1>
+      <div class="card checkout-card">
+        <form id="checkout-form">
+          <fieldset>
+            <legend>Shipping details</legend>
+            <label>Full name<br/><input name="name" required></label>
+            <label>Email<br/><input name="email" type="email" required></label>
+            <label>Address<br/><input name="address" required></label>
+            <label>City<br/><input name="city" required></label>
+            <label>Postal code<br/><input name="postal" required></label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Payment</legend>
+            <label>Card number<br/><input name="card" inputmode="numeric" required></label>
+            <label>Expiry<br/><input name="expiry" required></label>
+            <label>CVC<br/><input name="cvc" required></label>
+          </fieldset>
+
+          <div style="margin-top:1rem">
+            <button class="btn btn-primary" type="submit">Pay now</button>
+          </div>
+        </form>
+        <div id="checkout-status" class="muted" style="margin-top:1rem"></div>
+      </div>
+    </main>
+
+    <footer class="container footer">
+      <small>© 2025 ShopEasy</small>
+    </footer>
+  </div>
+
+  <script src="api.js"></script>
+  <script src="script.js"></script>
+  <script>initCheckoutPage();</script>
+</body>
+</html>
